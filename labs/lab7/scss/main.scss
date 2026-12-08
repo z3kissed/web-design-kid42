@@ -1,0 +1,156 @@
+// Загальні змінні препроцесора SCSS
+$bg-night: #091326;
+$bg-glow: #13294b;
+$surface-card: #10203a;
+$surface-item: #172b4d;
+$accent-gold: #f5c451;
+$accent-frost: #7dd3fc;
+$text-main: #f8fafc;
+$text-muted: #cbd5e1;
+
+$font-heading: 'Cormorant Garamond', Georgia, serif;
+$font-body: 'Inter', Arial, sans-serif;
+
+$container-max: 760px;
+$space-sm: 12px;
+$space-md: 24px;
+$space-lg: 36px;
+$radius-card: 20px;
+$radius-pill: 999px;
+$radius-item: 12px;
+$shadow-card: 0 24px 60px rgba(2, 8, 23, 0.65);
+
+// Блок: page
+.page {
+  margin: 0;
+  min-height: 100vh;
+  font-family: $font-body;
+  color: $text-main;
+  background:
+    radial-gradient(circle at top right, rgba($accent-frost, 0.16), transparent 45%),
+    radial-gradient(circle at bottom left, rgba($accent-gold, 0.14), transparent 40%),
+    linear-gradient(160deg, $bg-night 0%, $bg-glow 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: $space-md;
+
+  &__inner {
+    width: 100%;
+    max-width: $container-max;
+  }
+}
+
+// Блок: card та модифікатори
+.card {
+  background-color: $surface-card;
+  border-radius: $radius-card;
+  padding: $space-lg;
+  box-shadow: $shadow-card;
+  border: 1px solid rgba($accent-frost, 0.2);
+
+  &--festive {
+    border-color: rgba($accent-gold, 0.45);
+  }
+
+  &__header {
+    margin-bottom: $space-md;
+  }
+
+  &__badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: $radius-pill;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    margin-bottom: $space-sm;
+
+    &--new-year {
+      background-color: rgba($accent-gold, 0.16);
+      color: $accent-gold;
+      border: 1px solid rgba($accent-gold, 0.4);
+    }
+  }
+}
+
+// Блок: greeting та елементи
+.greeting {
+  &__title {
+    margin: 0 0 $space-sm;
+    font-family: $font-heading;
+    font-size: clamp(30px, 5vw, 44px);
+    line-height: 1.15;
+    color: $text-main;
+  }
+
+  &__subtitle {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: $text-muted;
+  }
+}
+
+// Блок: wishes та елементи/модифікатори
+.wishes {
+  margin-bottom: $space-md;
+
+  &__heading {
+    margin: 0 0 $space-sm;
+    font-family: $font-heading;
+    font-size: 26px;
+    color: $accent-frost;
+  }
+
+  &__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: $space-sm;
+  }
+
+  &__item {
+    padding: 14px 18px;
+    border-radius: $radius-item;
+    background-color: $surface-item;
+    color: $text-main;
+    font-size: 15px;
+    line-height: 1.5;
+    border-left: 3px solid rgba($accent-frost, 0.5);
+
+    &--highlight {
+      border-left-color: $accent-gold;
+      background-color: rgba($accent-gold, 0.1);
+    }
+  }
+}
+
+// Блок: footer та елементи
+.footer {
+  padding-top: $space-md;
+  border-top: 1px solid rgba($accent-frost, 0.16);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: $space-sm;
+
+  &__author {
+    margin: 0;
+    font-size: 14px;
+    color: $text-muted;
+  }
+
+  &__link {
+    color: $accent-gold;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
