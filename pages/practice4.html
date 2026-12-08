@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практична робота № 4 — Повнорозмірна клавіатура (CSS Grid)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="practice4.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="page-header">
+      <h1>Практична робота № 4 — Повнорозмірна клавіатура (CSS Grid)</h1>
+      <p>Студент: Татарченко Євген Олексійович, група КІД-42 | <a href="../index.html">На головну</a></p>
+    </header>
+
+    <main class="keyboard-shell" aria-label="Повнорозмірна клавіатура">
+      <div class="top-row-grid">
+        <button type="button" class="key key-fn">Esc</button>
+
+        <div class="fn-group">
+          <button type="button" class="key key-fn">F1</button>
+          <button type="button" class="key key-fn">F2</button>
+          <button type="button" class="key key-fn">F3</button>
+          <button type="button" class="key key-fn">F4</button>
+        </div>
+
+        <div class="fn-group">
+          <button type="button" class="key key-fn">F5</button>
+          <button type="button" class="key key-fn">F6</button>
+          <button type="button" class="key key-fn">F7</button>
+          <button type="button" class="key key-fn">F8</button>
+        </div>
+
+        <div class="fn-group">
+          <button type="button" class="key key-fn">F9</button>
+          <button type="button" class="key key-fn">F10</button>
+          <button type="button" class="key key-fn">F11</button>
+          <button type="button" class="key key-fn">F12</button>
+        </div>
+
+        <div class="sys-group">
+          <button type="button" class="key key-sys">PrtSc</button>
+          <button type="button" class="key key-sys is-active">ScrLk</button>
+          <button type="button" class="key key-sys">Pause</button>
+        </div>
+      </div>
+
+      <div class="lower-body-grid">
+        <div class="main-alpha-grid">
+          <button type="button" class="key"><span class="sub">~</span>`</button>
+          <button type="button" class="key"><span class="sub">!</span>1</button>
+          <button type="button" class="key"><span class="sub">@</span>2</button>
+          <button type="button" class="key"><span class="sub">#</span>3</button>
+          <button type="button" class="key"><span class="sub">$</span>4</button>
+          <button type="button" class="key"><span class="sub">%</span>5</button>
+          <button type="button" class="key"><span class="sub">^</span>6</button>
+          <button type="button" class="key"><span class="sub">&amp;</span>7</button>
+          <button type="button" class="key"><span class="sub">*</span>8</button>
+          <button type="button" class="key"><span class="sub">(</span>9</button>
+          <button type="button" class="key"><span class="sub">)</span>0</button>
+          <button type="button" class="key"><span class="sub">_</span>-</button>
+          <button type="button" class="key"><span class="sub">+</span>=</button>
+          <button type="button" class="key key-mod span-backspace">Backspace</button>
+
+          <button type="button" class="key key-mod span-tab">Tab</button>
+          <button type="button" class="key">Q</button>
+          <button type="button" class="key is-active">W</button>
+          <button type="button" class="key">E</button>
+          <button type="button" class="key">R</button>
+          <button type="button" class="key">T</button>
+          <button type="button" class="key">Y</button>
+          <button type="button" class="key">U</button>
+          <button type="button" class="key">I</button>
+          <button type="button" class="key">O</button>
+          <button type="button" class="key">P</button>
+          <button type="button" class="key"><span class="sub">{</span>[</button>
+          <button type="button" class="key"><span class="sub">}</span>]</button>
+          <button type="button" class="key key-mod span-backslash"><span class="sub">|</span>\</button>
+
+          <button type="button" class="key key-mod span-caps">Caps Lock</button>
+          <button type="button" class="key">A</button>
+          <button type="button" class="key">S</button>
+          <button type="button" class="key">D</button>
+          <button type="button" class="key">F</button>
+          <button type="button" class="key">G</button>
+          <button type="button" class="key">H</button>
+          <button type="button" class="key">J</button>
+          <button type="button" class="key">K</button>
+          <button type="button" class="key">L</button>
+          <button type="button" class="key"><span class="sub">:</span>;</button>
+          <button type="button" class="key"><span class="sub">"</span>'</button>
+          <button type="button" class="key key-mod span-enter">Enter</button>
+
+          <button type="button" class="key key-mod span-shift-l">Shift</button>
+          <button type="button" class="key">Z</button>
+          <button type="button" class="key">X</button>
+          <button type="button" class="key">C</button>
+          <button type="button" class="key">V</button>
+          <button type="button" class="key">B</button>
+          <button type="button" class="key">N</button>
+          <button type="button" class="key">M</button>
+          <button type="button" class="key"><span class="sub">&lt;</span>,</button>
+          <button type="button" class="key"><span class="sub">&gt;</span>.</button>
+          <button type="button" class="key"><span class="sub">?</span>/</button>
+          <button type="button" class="key key-mod span-shift-r">Shift</button>
+
+          <button type="button" class="key key-mod span-bottom">Ctrl</button>
+          <button type="button" class="key key-mod span-bottom">Win</button>
+          <button type="button" class="key key-mod span-bottom">Alt</button>
+          <button type="button" class="key key-space span-space">Space</button>
+          <button type="button" class="key key-mod span-bottom">Alt Gr</button>
+          <button type="button" class="key key-mod span-bottom" disabled>Win</button>
+          <button type="button" class="key key-mod span-bottom">Menu</button>
+          <button type="button" class="key key-mod span-bottom">Ctrl</button>
+        </div>
+
+        <div class="nav-arrows-grid">
+          <div class="nav-block-grid">
+            <button type="button" class="key key-nav">Ins</button>
+            <button type="button" class="key key-nav">Home</button>
+            <button type="button" class="key key-nav">PgUp</button>
+            <button type="button" class="key key-nav">Del</button>
+            <button type="button" class="key key-nav">End</button>
+            <button type="button" class="key key-nav">PgDn</button>
+          </div>
+
+          <div class="arrows-block-grid">
+            <button type="button" class="key key-arrow arrow-up">&#8593;</button>
+            <button type="button" class="key key-arrow arrow-left">&#8592;</button>
+            <button type="button" class="key key-arrow arrow-down">&#8595;</button>
+            <button type="button" class="key key-arrow arrow-right">&#8594;</button>
+          </div>
+        </div>
+
+        <div class="numpad-grid">
+          <button type="button" class="key key-num is-active">Num</button>
+          <button type="button" class="key key-num">/</button>
+          <button type="button" class="key key-num">*</button>
+          <button type="button" class="key key-num">-</button>
+
+          <button type="button" class="key key-num">7</button>
+          <button type="button" class="key key-num">8</button>
+          <button type="button" class="key key-num">9</button>
+          <button type="button" class="key key-num num-plus">+</button>
+
+          <button type="button" class="key key-num">4</button>
+          <button type="button" class="key key-num">5</button>
+          <button type="button" class="key key-num">6</button>
+
+          <button type="button" class="key key-num">1</button>
+          <button type="button" class="key key-num">2</button>
+          <button type="button" class="key key-num">3</button>
+          <button type="button" class="key key-num num-enter">Enter</button>
+
+          <button type="button" class="key key-num num-zero">0</button>
+          <button type="button" class="key key-num">.</button>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
