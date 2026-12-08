@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота № 6 — CSS-анімація та спрайти Покемонів</title>
+  <link rel="stylesheet" href="lab6.css">
+</head>
+<body>
+  <div class="page-container">
+    <header class="lab-header">
+      <h1>Лабораторна робота № 6 — Анімація CSS та спрайти Покемонів</h1>
+      <p>Студент: Татарченко Євген Олексійович, група КІД-42 | <a href="../index.html">На головну</a></p>
+    </header>
+
+    <input type="checkbox" id="toggle-anim" class="anim-toggle-input" aria-label="Пауза або запуск анімації">
+
+    <div class="controls-bar">
+      <label for="toggle-anim" class="control-btn">Пауза / Продовжити анімацію</label>
+      <span class="sprite-credit">Спрайт: <a href="https://pokemondb.net/sprites/pikachu" target="_blank" rel="noopener noreferrer">Pokemondb.net</a></span>
+    </div>
+
+    <main class="scene-stage" aria-label="Анімована сцена з Пікачу на гірській галявині">
+      <div class="sky-layer"></div>
+      <div class="stars-layer"></div>
+      <div class="celestial-body"></div>
+
+      <div class="cloud cloud-1"></div>
+      <div class="cloud cloud-2"></div>
+      <div class="cloud cloud-3"></div>
+
+      <div class="hills-back"></div>
+      <div class="hills-front"></div>
+
+      <div class="ground-track"></div>
+
+      <div class="pikachu-wrapper">
+        <div class="electric-aura"></div>
+        <img
+          src="https://img.pokemondb.net/sprites/black-white/anim/normal/pikachu.gif"
+          alt="Анімований спрайт Пікачу"
+          class="pikachu-sprite"
+        >
+        <div class="char-shadow"></div>
+      </div>
+
+      <div class="pokeball-obstacle" aria-hidden="true"></div>
+    </main>
+  </div>
+</body>
+</html>
