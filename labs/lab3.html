@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Flexbox Layout — КІД-42</title>
+  <link rel="stylesheet" href="lab3.css">
+</head>
+<body>
+  <header class="yt-header">
+    <div class="yt-header-left">
+      <button type="button" class="icon-btn" aria-label="Меню">&#9776;</button>
+      <a href="../index.html" class="yt-logo">
+        <span class="yt-logo-icon">&#9654;</span>
+        <span class="yt-logo-text">YouTube</span>
+      </a>
+    </div>
+
+    <form class="yt-search-form" action="#" method="get">
+      <input type="text" class="yt-search-input" placeholder="Пошук" aria-label="Пошук">
+      <button type="submit" class="yt-search-btn" aria-label="Шукати">&#128269;</button>
+      <button type="button" class="icon-btn yt-voice-btn" aria-label="Голосовий пошук">&#127908;</button>
+    </form>
+
+    <div class="yt-header-right">
+      <button type="button" class="icon-btn" aria-label="Створити">&#43;</button>
+      <button type="button" class="icon-btn" aria-label="Сповіщення">&#128276;</button>
+      <div class="yt-avatar" title="Татарченко Євген (КІД-42)">ЄТ</div>
+    </div>
+  </header>
+
+  <div class="yt-body">
+    <aside class="yt-sidebar">
+      <nav class="yt-nav-group">
+        <a href="#" class="yt-nav-item active">
+          <span class="nav-icon">&#8962;</span>
+          <span>Головна</span>
+        </a>
+        <a href="#" class="yt-nav-item">
+          <span class="nav-icon">&#9654;</span>
+          <span>Shorts</span>
+        </a>
+        <a href="#" class="yt-nav-item">
+          <span class="nav-icon">&#9783;</span>
+          <span>Підписки</span>
+        </a>
+      </nav>
+
+      <nav class="yt-nav-group">
+        <a href="#" class="yt-nav-item">
+          <span class="nav-icon">&#128218;</span>
+          <span>Бібліотека</span>
+        </a>
+        <a href="#" class="yt-nav-item">
+          <span class="nav-icon">&#128337;</span>
+          <span>Історія</span>
+        </a>
+        <a href="#" class="yt-nav-item">
+          <span class="nav-icon">&#127909;</span>
+          <span>Ваші відео</span>
+        </a>
+        <a href="#" class="yt-nav-item">
+          <span class="nav-icon">&#9200;</span>
+          <span>Переглянути пізніше</span>
+        </a>
+        <a href="#" class="yt-nav-item">
+          <span class="nav-icon">&#128077;</span>
+          <span>Вподобані відео</span>
+        </a>
+      </nav>
+
+      <div class="yt-sidebar-footer">
+        <p><a href="../index.html">На головну портфоліо</a></p>
+        <p>Татарченко Є. О., КІД-42</p>
+      </div>
+    </aside>
+
+    <main class="yt-main">
+      <div class="yt-chips">
+        <button type="button" class="chip active">Усе</button>
+        <button type="button" class="chip">Музика</button>
+        <button type="button" class="chip">Ігри</button>
+        <button type="button" class="chip">Програмування</button>
+        <button type="button" class="chip">Кіберспорт</button>
+        <button type="button" class="chip">Мережі та ОС</button>
+        <button type="button" class="chip">Новини</button>
+        <button type="button" class="chip">Подкасти</button>
+      </div>
+
+      <section class="yt-videos-grid">
+        <article class="video-card">
+          <div class="video-thumb">
+            <span class="video-duration">18:42</span>
+          </div>
+          <div class="video-meta">
+            <div class="channel-avatar">WD</div>
+            <div class="video-info">
+              <h3 class="video-title">Повний розбір CSS Flexbox на практиці — верстка інтерфейсу</h3>
+              <p class="channel-name">Web Design UA</p>
+              <p class="video-stats">42 тис. переглядів • 3 дні тому</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-thumb">
+            <span class="video-duration">24:15</span>
+          </div>
+          <div class="video-meta">
+            <div class="channel-avatar">D2</div>
+            <div class="video-info">
+              <h3 class="video-title">Аналіз драфтів, таймінгів та True Sight у рейтингових матчах</h3>
+              <p class="channel-name">Dota Tactics</p>
+              <p class="video-stats">118 тис. переглядів • 1 тиждень тому</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-thumb">
+            <span class="video-duration">12:08</span>
+          </div>
+          <div class="video-meta">
+            <div class="channel-avatar">PY</div>
+            <div class="video-info">
+              <h3 class="video-title">Python та чисельні методи: побудова графіків і моделювання</h3>
+              <p class="channel-name">Code &amp; Math</p>
+              <p class="video-stats">19 тис. переглядів • 5 днів тому</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-thumb">
+            <span class="video-duration">31:50</span>
+          </div>
+          <div class="video-meta">
+            <div class="channel-avatar">NW</div>
+            <div class="video-info">
+              <h3 class="video-title">Комутація пакетів та протоколи квитирования у мережах</h3>
+              <p class="channel-name">NetSystems Lab</p>
+              <p class="video-stats">27 тис. переглядів • 2 тижні тому</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-thumb">
+            <span class="video-duration">15:27</span>
+          </div>
+          <div class="video-meta">
+            <div class="channel-avatar">FZ</div>
+            <div class="video-info">
+              <h3 class="video-title">Системи нечіткого виводу Мамдані у MATLAB та Octave</h3>
+              <p class="channel-name">Fuzzy Logic Hub</p>
+              <p class="video-stats">14 тис. переглядів • 4 дні тому</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-thumb">
+            <span class="video-duration">09:44</span>
+          </div>
+          <div class="video-meta">
+            <div class="channel-avatar">GH</div>
+            <div class="video-info">
+              <h3 class="video-title">Публікація статичних сайтів через GitHub та GitHub Pages</h3>
+              <p class="channel-name">Git Workflow</p>
+              <p class="video-stats">63 тис. переглядів • 6 днів тому</p>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
