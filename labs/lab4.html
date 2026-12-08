@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота № 4 — Weekly Plan (CSS Grid)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lab4.css">
+</head>
+<body>
+  <div class="planner-grid">
+    <header class="planner-title-box">
+      <h1>WEEKLY PLAN</h1>
+    </header>
+
+    <section class="week-of-box">
+      <label for="week-of-input" class="section-label">WEEK OF</label>
+      <input type="text" id="week-of-input" class="line-input" placeholder="Введіть дати тижня...">
+    </section>
+
+    <section class="healthy-habit-box">
+      <h2 class="section-label">HEALTHY HABIT</h2>
+      <div class="habit-lines">
+        <div class="habit-row">
+          <input type="checkbox" id="habit-1">
+          <input type="text" class="line-input" placeholder="Звичка 1...">
+        </div>
+        <div class="habit-row">
+          <input type="checkbox" id="habit-2">
+          <input type="text" class="line-input" placeholder="Звичка 2...">
+        </div>
+        <div class="habit-row">
+          <input type="checkbox" id="habit-3">
+          <input type="text" class="line-input" placeholder="Звичка 3...">
+        </div>
+      </div>
+    </section>
+
+    <section class="day-box day-monday">
+      <h2 class="day-title">MONDAY</h2>
+      <div class="lines-list">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+      </div>
+    </section>
+
+    <section class="day-box day-tuesday">
+      <h2 class="day-title">TUESDAY</h2>
+      <div class="lines-list">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+      </div>
+    </section>
+
+    <section class="day-box day-wednesday">
+      <h2 class="day-title">WEDNESDAY</h2>
+      <div class="lines-list">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+      </div>
+    </section>
+
+    <aside class="todo-box">
+      <h2 class="todo-heading">TO DO</h2>
+
+      <div class="todo-subsection">
+        <h3 class="sub-heading">TOP 3 GOALS</h3>
+        <div class="check-row">
+          <input type="checkbox" id="goal-1">
+          <input type="text" class="line-input" placeholder="Головна ціль 1">
+        </div>
+        <div class="check-row">
+          <input type="checkbox" id="goal-2">
+          <input type="text" class="line-input" placeholder="Головна ціль 2">
+        </div>
+        <div class="check-row">
+          <input type="checkbox" id="goal-3">
+          <input type="text" class="line-input" placeholder="Головна ціль 3">
+        </div>
+      </div>
+
+      <div class="todo-subsection">
+        <h3 class="sub-heading">EVERYTHING ELSE</h3>
+        <div class="check-row">
+          <input type="checkbox" id="other-1">
+          <input type="text" class="line-input">
+        </div>
+        <div class="check-row">
+          <input type="checkbox" id="other-2">
+          <input type="text" class="line-input">
+        </div>
+        <div class="check-row">
+          <input type="checkbox" id="other-3">
+          <input type="text" class="line-input">
+        </div>
+        <div class="check-row">
+          <input type="checkbox" id="other-4">
+          <input type="text" class="line-input">
+        </div>
+        <div class="check-row">
+          <input type="checkbox" id="other-5">
+          <input type="text" class="line-input">
+        </div>
+        <div class="check-row">
+          <input type="checkbox" id="other-6">
+          <input type="text" class="line-input">
+        </div>
+        <div class="check-row">
+          <input type="checkbox" id="other-7">
+          <input type="text" class="line-input">
+        </div>
+        <div class="check-row">
+          <input type="checkbox" id="other-8">
+          <input type="text" class="line-input">
+        </div>
+      </div>
+    </aside>
+
+    <section class="day-box day-thursday">
+      <h2 class="day-title">THURSDAY</h2>
+      <div class="lines-list">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+      </div>
+    </section>
+
+    <section class="day-box day-friday">
+      <h2 class="day-title">FRIDAY</h2>
+      <div class="lines-list">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+      </div>
+    </section>
+
+    <section class="day-box day-saturday">
+      <h2 class="day-title">SATURDAY</h2>
+      <div class="lines-list">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+      </div>
+    </section>
+
+    <section class="day-box day-sunday">
+      <h2 class="day-title">SUNDAY</h2>
+      <div class="lines-list">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+        <input type="text" class="line-input">
+      </div>
+    </section>
+
+    <section class="next-week-box">
+      <h2 class="sub-heading">NEXT WEEK</h2>
+      <div class="check-row">
+        <input type="checkbox" id="next-1">
+        <input type="text" class="line-input">
+      </div>
+      <div class="check-row">
+        <input type="checkbox" id="next-2">
+        <input type="text" class="line-input">
+      </div>
+      <div class="check-row">
+        <input type="checkbox" id="next-3">
+        <input type="text" class="line-input">
+      </div>
+      <div class="check-row">
+        <input type="checkbox" id="next-4">
+        <input type="text" class="line-input">
+      </div>
+      <div class="check-row">
+        <input type="checkbox" id="next-5">
+        <input type="text" class="line-input">
+      </div>
+      <div class="check-row">
+        <input type="checkbox" id="next-6">
+        <input type="text" class="line-input">
+      </div>
+    </section>
+
+    <section class="reflect-box rocked-box">
+      <div class="reflect-header">
+        <input type="checkbox" id="rocked-check">
+        <label for="rocked-check" class="section-label">ROCKED IT</label>
+      </div>
+      <textarea class="reflect-area" placeholder="Що вдалося найкраще цього тижня..."></textarea>
+    </section>
+
+    <section class="reflect-box improve-box">
+      <div class="reflect-header">
+        <input type="checkbox" id="improve-check">
+        <label for="improve-check" class="section-label">ROOM FOR IMPROVEMENT</label>
+      </div>
+      <textarea class="reflect-area" placeholder="Що можна покращити наступного тижня..."></textarea>
+    </section>
+  </div>
+</body>
+</html>
