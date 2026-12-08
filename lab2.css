@@ -1,0 +1,80 @@
+/* 1. Перший елемент li — жирний шрифт */
+li:first-child {
+    font-weight: bold;
+}
+
+/* 2. Усі елементи a, які є останніми дочірніми елементами свого батька — червоний колір */
+a:last-child {
+    color: red;
+}
+
+/* 3. Усі елементи input, які вимкнено (disabled) — сірий фоновий колір */
+input:disabled {
+    background-color: #d3d3d3;
+}
+
+/* 4. Усі елементи p, які є прямими дочірніми елементами елемента div — напівжирний шрифт */
+div > p {
+    font-weight: 600;
+}
+
+/* 5. Усі елементи, які мають атрибут href, що починається з https — зелений колір */
+[href^="https"] {
+    color: green;
+}
+
+/* 6. Усі елементи input, які мають атрибут type як text — рамка 1px суцільним синім кольором */
+input[type="text"] {
+    border: 1px solid blue;
+}
+
+/* 7. Усі елементи li, які є першими або останніми дочірніми елементами батьківського елемента — 24px */
+li:first-child,
+li:last-child {
+    font-size: 24px;
+}
+
+/* 8. Усі елементи p, які є нащадками елемента div — 16px */
+div p {
+    font-size: 16px;
+}
+
+/* 9. Усі елементи input зі значенням checked — світло-блакитний фон */
+input:checked {
+    background-color: lightblue;
+}
+
+/* 10. Усі елементи a, які є прямими дочірніми елементами li — підкреслений текст */
+li > a {
+    text-decoration: underline;
+}
+
+/* 11. Усі елементи li, які є парними елементами батьківського елемента — жирний шрифт */
+li:nth-child(even) {
+    font-weight: bold;
+}
+
+/* 12. Усі елементи input з атрибутом type="text" і не disabled — сірий фоновий колір */
+input[type="text"]:not(:disabled) {
+    background-color: #d3d3d3;
+}
+
+/* 13. Усі елементи p, які є першими дочірніми елементами батьківського елемента — 24px */
+p:first-child {
+    font-size: 24px;
+}
+
+/* 14. Елемент li, який йде після елемента з класом .special — перекреслений текст */
+.special + li {
+    text-decoration: line-through;
+}
+
+/* 15. Перша літера кожного елемента p — розмір шрифту 36px */
+p::first-letter {
+    font-size: 36px;
+}
+
+/* 16. Псевдоелемент ::after для кожного елемента a зі значенням "7" */
+a::after {
+    content: "7";
+}
