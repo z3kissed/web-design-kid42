@@ -1,0 +1,185 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: #f3f4f6;
+  color: #111827;
+  padding: 20px;
+}
+
+/* Основна сітка шаблону планера на CSS Grid */
+.planner-grid {
+  width: 96%;
+  max-width: 1120px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border: 2px solid #1f2937;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.15fr);
+  grid-template-areas:
+    "title title weekof habit"
+    "mon tue wed todo"
+    "thu fri sat todo"
+    "sun . next todo"
+    "rocked rocked improve improve";
+}
+
+.planner-title-box {
+  grid-area: title;
+  padding: 16px 20px;
+  border-right: 1.5px solid #1f2937;
+  border-bottom: 1.5px solid #1f2937;
+  display: grid;
+  align-items: center;
+}
+
+.planner-title-box h1 {
+  font-family: "Caveat", cursive;
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  line-height: 1;
+}
+
+.week-of-box {
+  grid-area: weekof;
+  padding: 14px 16px;
+  border-right: 1.5px solid #1f2937;
+  border-bottom: 1.5px solid #1f2937;
+  display: grid;
+  align-content: space-between;
+  gap: 8px;
+}
+
+.healthy-habit-box {
+  grid-area: habit;
+  padding: 14px 16px;
+  border-bottom: 1.5px solid #1f2937;
+  display: grid;
+  gap: 8px;
+}
+
+.day-monday { grid-area: mon; }
+.day-tuesday { grid-area: tue; }
+.day-wednesday { grid-area: wed; }
+.day-thursday { grid-area: thu; }
+.day-friday { grid-area: fri; }
+.day-saturday { grid-area: sat; }
+.day-sunday { grid-area: sun; }
+.todo-box { grid-area: todo; border-left: 1.5px solid #1f2937; }
+.next-week-box { grid-area: next; border-right: 1.5px solid #1f2937; border-bottom: 1.5px solid #1f2937; }
+.rocked-box { grid-area: rocked; border-right: 1.5px solid #1f2937; }
+.improve-box { grid-area: improve; }
+
+.day-box,
+.todo-box,
+.next-week-box,
+.reflect-box {
+  padding: 14px 16px;
+  border-bottom: 1.5px solid #1f2937;
+  display: grid;
+  align-content: start;
+  gap: 10px;
+}
+
+.day-monday,
+.day-tuesday,
+.day-thursday,
+.day-friday,
+.day-saturday,
+.day-sunday {
+  border-right: 1.5px solid #1f2937;
+}
+
+.rocked-box,
+.improve-box {
+  border-bottom: none;
+}
+
+.section-label,
+.day-title,
+.todo-heading,
+.sub-heading {
+  font-family: "Caveat", cursive;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.todo-heading {
+  font-size: 28px;
+  border-bottom: 1.5px solid #1f2937;
+  padding-bottom: 6px;
+}
+
+.todo-subsection {
+  display: grid;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.lines-list,
+.habit-lines {
+  display: grid;
+  gap: 8px;
+}
+
+.habit-row,
+.check-row {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+}
+
+.line-input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #9ca3af;
+  background: transparent;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  padding: 3px 2px;
+  color: #111827;
+}
+
+.line-input:focus {
+  outline: none;
+  border-bottom-color: #111827;
+}
+
+input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #111827;
+}
+
+.reflect-header {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+}
+
+.reflect-area {
+  width: 100%;
+  min-height: 84px;
+  resize: vertical;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  padding: 8px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  background: transparent;
+  color: #111827;
+}
+
+.reflect-area:focus {
+  outline: none;
+  border-color: #111827;
+}
