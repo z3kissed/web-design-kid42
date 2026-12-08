@@ -3,56 +3,91 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Особистий вебсайт — Татарченко Євген</title>
-  <link rel="stylesheet" href="css/style.css">
+  <title>Особистий вебсайт — Татарченко Євген | КІД-42</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
 </head>
 <body>
-  <header>
-    <h1>Особистий вебсайт — Татарченко Євген Олексійович</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html">Головна</a></li>
-        <li><a href="#about">Про мене</a></li>
-        <li><a href="#practices">Практичні роботи</a></li>
-        <li><a href="#labs">Лабораторні заняття</a></li>
-      </ul>
-    </nav>
+  <header class="header">
+    <div class="wrapper header__row">
+      <a href="index.html" class="logo">Татарченко Євген · КІД-42</a>
+      <nav class="nav">
+        <a href="#about" class="nav__link">Про мене</a>
+        <a href="#labs" class="nav__link">Лабораторні</a>
+        <a href="#practices" class="nav__link">Практичні</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section id="about">
-      <h2>Про мене</h2>
-      <p><strong>Ім'я:</strong> Татарченко Євген Олексійович</p>
-      <p><strong>Група:</strong> КІД-42 (Державний університет інформаційно-комунікаційних технологій)</p>
-      <p><strong>Контакти:</strong> ove4kin03@gmail.com | м. Київ</p>
-      <p><strong>Коротка біографія:</strong> Студент факультету інформаційних технологій, вивчаю вебпрограмування, комп'ютерні мережі та програмну інженерію.</p>
+  <main class="wrapper">
+    <section id="about" class="hero">
+      <p class="hero__eyebrow">PORTFOLIO UI · WEB &amp; MOBILE · ДУІКТ · КІД-42</p>
+      <h1 class="hero__title">Особистий вебсайт — Татарченко Євген Олексійович</h1>
+      <p class="hero__text">
+        Студент групи КІД-42 (Державний університет інформаційно-комунікаційних технологій), м. Київ. Вивчаю вебпрограмування, комп'ютерні мережі та програмну інженерію. Контакти: ove4kin03@gmail.com.
+      </p>
+      <div class="hero__actions">
+        <a href="#labs" class="btn btn--primary">Лабораторні роботи</a>
+        <a href="#practices" class="btn btn--ghost">Практичні роботи</a>
+        <a href="labs/lab5.html" class="btn btn--ghost">Адаптивна сторінка (ЛР № 5 / № 8)</a>
+      </div>
     </section>
 
-    <section id="practices">
-      <h2>Практичні роботи</h2>
-      <ul>
-        <li>
-          <a href="pages/practice1.html">Практичне заняття № 1. Основи HTML</a> — створення структури персонального сайту та таблиці розкладу занять групи КІД-42 на місяць.
-        </li>
-        <li>
-          <a href="labs/lab1.html">Практичне заняття № 2. Основи CSS</a> — стилізація вебформи реєстрації (кольори фону й тексту, ширина, внутрішні відступи, закруглені кути, тіні та позиціонування).
-        </li>
-      </ul>
+    <section id="labs" class="section">
+      <h2 class="section__title">Лабораторні заняття</h2>
+      <div class="grid">
+        <article class="card">
+          <h3 class="card__title">Лабораторне заняття № 1. Основи HTML</h3>
+          <p class="card__desc">HTML-форма реєстрації користувача з валідацією полів та відправкою даних на сервер (webhook.site).</p>
+          <a href="labs/lab1.html" class="card__link">Відкрити роботу</a>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Лабораторна робота № 5 / № 8. Figma та мобільна адаптивність</h3>
+          <p class="card__desc">Сторінка за Figma-темплейтом із зафіксованим посиланням (position: fixed) та адаптивністю під мобільні пристрої.</p>
+          <a href="labs/lab5.html" class="card__link">Відкрити роботу</a>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Лабораторна робота № 6. CSS-анімація та Покемони</h3>
+          <p class="card__desc">Анімована сцена зі спрайтом Покемона, паралаксом фону та керуванням паузою на чистому CSS.</p>
+          <a href="labs/lab6.html" class="card__link">Відкрити роботу</a>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Лабораторна робота № 7. Новорічна листівка</h3>
+          <p class="card__desc">Ізольована робота з методологією БЕМ та препроцесором SCSS у директорії labs/lab7/.</p>
+          <a href="labs/lab7/index.html" class="card__link">Відкрити роботу</a>
+        </article>
+      </div>
     </section>
 
-    <section id="labs">
-      <h2>Лабораторні заняття</h2>
-      <ul>
-        <li>
-          <a href="labs/lab1.html">Лабораторне заняття № 1. Основи HTML</a> — створення HTML-форми реєстрації користувача з валідацією полів та відправкою даних на сервер (webhook.site).
-        </li>
-      </ul>
+    <section id="practices" class="section">
+      <h2 class="section__title">Практичні роботи</h2>
+      <div class="grid">
+        <article class="card">
+          <h3 class="card__title">Практичне заняття № 1. Основи HTML</h3>
+          <p class="card__desc">Структура персонального сайту та таблиця розкладу занять групи КІД-42 на місяць.</p>
+          <a href="pages/practice1.html" class="card__link">Відкрити роботу</a>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Практичне заняття № 2. Основи CSS</h3>
+          <p class="card__desc">Стилізація вебформи реєстрації (кольори, шрифти, відступи, скруглення, тіні та позиціонування).</p>
+          <a href="labs/lab1.html" class="card__link">Відкрити роботу</a>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Практична робота № 4. CSS Grid</h3>
+          <p class="card__desc">Верстка на CSS Grid з адаптивною сіткою та інтерактивними станами елементів.</p>
+          <a href="pages/practice4.html" class="card__link">Відкрити роботу</a>
+        </article>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Татарченко Євген Олексійович | Група КІД-42 | Київ</p>
-    <p>Email: ove4kin03@gmail.com | <a href="https://github.com/z3kissed/web-design-kid42" target="_blank">Репозиторій на GitHub</a></p>
+  <footer class="footer">
+    <div class="wrapper footer__row">
+      <span>&copy; 2026 Татарченко Євген Олексійович · Група КІД-42 · Київ</span>
+      <a href="https://github.com/z3kissed/web-design-kid42" target="_blank" rel="noopener noreferrer" class="footer__link">Репозиторій на GitHub</a>
+    </div>
   </footer>
 </body>
 </html>
